@@ -8,22 +8,27 @@
 		.grid {
 			margin: 1rem 0;
 		}
+
 		.title-row {
 			display: flex;
 			justify-content: space-around;
 			white-space: nowrap;
 		}
+
 		.title {
 			font-size: 1.25rem;
 		}
+
 		.text {
 			font-size: 1rem;
 			margin: 0 0.25rem;
 		}
+
 		svg {
 			font-size: 1rem;
 			margin: 0 5%;
 		}
+
 		svg .ability {
 			font-size: 1.25rem;
 			display: flex;
@@ -34,20 +39,25 @@
 			padding: 0.25rem;
 			box-sizing: border-box;
 		}
+
 		table {
 			width: calc(100% - 0.5rem);
 			margin: 0.25rem;
 		}
+
 		.move td:first-child {
 			width: 20%;
 		}
+
 		.team td {
 			width: 33%;
 		}
+
 		.box {
 			position: relative;
 			width: 66%;
 		}
+
 		.tab {
 			margin: 0;
 			padding: 0;
@@ -58,21 +68,25 @@
 			justify-content: space-around;
 			align-items: flex-end;
 		}
+
 		.tab li {
 			background-color: #ccc;
 			border: 1px solid #fff;
 			padding: .5rem;
 		}
+
 		.tab li a {
 			text-decoration: none;
 			color: #000;
 			display: inline-block;
 			text-align: center;
 		}
+
 		.content {
 			border: 1px solid #888;
 			margin-top: 0;
 		}
+
 		.content1,
 		.content2,
 		.content3,
@@ -82,6 +96,7 @@
 			word-break: break-word;
 			word-wrap: break-word;
 		}
+
 		.content1:target,
 		.content2:target,
 		.content3:target,
@@ -89,6 +104,7 @@
 		.content5:target {
 			display: block;
 		}
+
 		.ap-btn {
 			float: right;
 		}
@@ -110,6 +126,7 @@
 			<input class="title" type="button" onclick=reset() value="全部重設">
 			<span class="title" id="energy">剩餘力量：60</span>
 			<span class="title" id="orb">拍檔滴晶：0</span>
+			<span class="title" id="releaseItemSet"></span>
 			<input class="title" type="button" onclick="autoPanel()" value="自動連接選中格子">
 		</div>
 		<div class="text" id="skill">技能名稱：</div>
@@ -118,12 +135,12 @@
 		<div class="text" id="sg" style="width: 32%; float: right;">石盤技能：<br></div>
 	</div>
 	<div class="text" class="box" style="width: 64%;">
-		<ul class="tab"><li><a href="#content1">尼多力諾</a></li></ul>
-		<div class="content"><div class="content1" id="content1"><table><tr><th colspan="3">★4 阪木♂&尼多力諾♂</th></tr><tr><td style="width:50%;text-align:center">體系</td><td style="width:50%;text-align:center">弱點</td></tr><tr><td style="width:50%;text-align:center">輔助型</td><td style="width:50%;text-align:center">地面</td></tr></table><table><tr style="background:#bededd"><td>Lv.</td><td>1</td><td>100</td><td>110</td><td>120</td><td>125</td><td>130</td><td>135</td><td>140</td><td>150</td></tr><tr style="background:#c5f0d2"><td>ＨＰ</td><td>95</td><td>511</td><td>541</td><td>571</td><td>586</td><td>601</td><td>616</td><td>631</td><td>661</td></tr><tr style="background:#efeccd"><td>攻擊</td><td>26</td><td>180</td><td>190</td><td>200</td><td>205</td><td>210</td><td>215</td><td>220</td><td>230</td></tr><tr style="background:#f2deb9"><td>防禦</td><td>12</td><td>179</td><td>191</td><td>203</td><td>209</td><td>215</td><td>221</td><td>227</td><td>239</td></tr><tr style="background:#d3f0f4"><td>特攻</td><td>10</td><td>160</td><td>170</td><td>180</td><td>185</td><td>190</td><td>195</td><td>200</td><td>210</td></tr><tr style="background:#bed3f0"><td>特防</td><td>12</td><td>179</td><td>191</td><td>203</td><td>209</td><td>215</td><td>221</td><td>227</td><td>239</td></tr><tr style="background:#dbcde7"><td>速度</td><td>11</td><td>177</td><td>189</td><td>201</td><td>207</td><td>213</td><td>219</td><td>225</td><td>237</td></tr></table><table class="move" style="background-color:#81549980"><tr><td>拍組招式</td><td>侵蝕世界之毒之衝擊</td></tr><tr><td>屬性</td><td>毒</td></tr><tr><td>分類</td><td>物理</td></tr><tr><td>威力</td><td>250</td></tr><tr><td>對象</td><td>對手１對拍組</td></tr><tr><td></td><td>沒有追加效果。</td></tr></table><table class="move" style="background-color:#81549980"><tr><td>寶可夢招式</td><td>毒尾 ▭▭</td></tr><tr><td>屬性</td><td>毒</td></tr><tr><td>分類</td><td>物理</td></tr><tr><td>威力</td><td>38</td></tr><tr><td>命中</td><td>100</td></tr><tr><td>對象</td><td>對手１對拍組</td></tr><tr><td></td><td>容易擊中要害。<br>有１０％的機率會讓對手陷入中毒狀態。</td></tr></table><table class="move" style="background-color:#6dbfb180"><tr><td>訓練家招式</td><td>傷藥 2/2</td></tr><tr><td>分類</td><td>變化</td></tr><tr><td>對象</td><td>我方１對拍組</td></tr><tr><td></td><td>回復我方的ＨＰ，約為最大ＨＰ的４０％。</td></tr></table><table class="move" style="background-color:#9b5f4180"><tr><td>寶可夢招式</td><td>跺腳 ▭▭</td></tr><tr><td>屬性</td><td>地面</td></tr><tr><td>分類</td><td>物理</td></tr><tr><td>威力</td><td>44</td></tr><tr><td>命中</td><td>100</td></tr><tr><td>對象</td><td>對手１對拍組</td></tr><tr><td></td><td>當自己上次使出的招式失敗時，威力會變成２倍。</td></tr></table><table class="move" style="background-color:#6dbfb180"><tr><td>訓練家招式</td><td>很行嘛！ 2/2</td></tr><tr><td>分類</td><td>變化</td></tr><tr><td>對象</td><td>我方全體拍組</td></tr><tr><td></td><td>提高我方全體拍組的防禦２階段。<br>提高我方全體拍組的擊中要害率１階段。</td></tr></table><table class="passive" style="background-color:#4ce1f780"><tr><td>被攻擊時賦予對手中毒２<br>受到招式攻擊時，有３０％的機率<br>會讓剛才來攻擊自己的對手陷入中毒狀態。</td></tr></table><table class="passive" style="background-color:#4ce1f780"><tr><td>被攻擊時招式計量槽增加４<br>受到招式攻擊時，有５０％的機率<br>會幫自己增加１條招式計量槽。</td></tr></table><table class="passive" style="background-color:#4ce1f780"><tr><td>解除異常狀態<br>當自己首次陷入異常狀態時，<br>會解除自己的異常狀態。</td></tr></table><table class="team"><tr><td style="background-color:#81549980">毒屬性<br>／輔助</td><td style="background-color:#6dbfb180">關都<br>／輔助</td><td style="background-color:#6dbfb180">邪惡組織<br>／輔助</td></tr><tr><td colspan="3" style="text-align:center;background-color:#6dbfb180">稀有↑２＆火辣辣↓１＆心暖暖↓１</td></tr></table></div></div></div>
+		<ul class="tab"><li><a href="#content1">霜奶仙</a></li></ul>
+		<div class="content"><div class="content1" id="content1"><table><tr><th colspan="3">★4 主角&霜奶仙♀</th></tr><tr><td style="width:50%;text-align:center">體系</td><td style="width:50%;text-align:center">弱點</td></tr><tr><td style="width:50%;text-align:center">輔助型</td><td style="width:50%;text-align:center">毒</td></tr></table><table><tr style="background:#bededd"><td>Lv.</td><td>1</td><td>100</td><td>140</td><td>180</td><td>200</td></tr><tr style="background:#c5f0d2"><td>ＨＰ</td><td>92</td><td>508</td><td>628</td><td>748</td><td>808</td></tr><tr style="background:#efeccd"><td>攻擊</td><td>14</td><td>134</td><td>166</td><td>198</td><td>214</td></tr><tr style="background:#f2deb9"><td>防禦</td><td>11</td><td>161</td><td>201</td><td>241</td><td>261</td></tr><tr style="background:#d3f0f4"><td>特攻</td><td>14</td><td>134</td><td>166</td><td>198</td><td>214</td></tr><tr style="background:#bed3f0"><td>特防</td><td>15</td><td>199</td><td>247</td><td>295</td><td>319</td></tr><tr style="background:#dbcde7"><td>速度</td><td>8</td><td>207</td><td>263</td><td>319</td><td>347</td></tr></table><table class="move" style="background-color:#ed9bb880"><tr><td>拍組招式</td><td>個人喜好風味之妖精光線</td></tr><tr><td>屬性</td><td>妖精</td></tr><tr><td>分類</td><td>特殊</td></tr><tr><td>威力</td><td>250</td></tr><tr><td>對象</td><td>對手１對拍組</td></tr><tr><td></td><td>沒有追加效果。</td></tr></table><table class="move" style="background-color:#96949380"><tr><td>寶可夢招式</td><td>撞擊 ▭</td></tr><tr><td>屬性</td><td>一般</td></tr><tr><td>分類</td><td>物理</td></tr><tr><td>威力</td><td>25</td></tr><tr><td>命中</td><td>100</td></tr><tr><td>對象</td><td>對手１對拍組</td></tr><tr><td></td><td>沒有追加效果。</td></tr></table><table class="move" style="background-color:#6dbfb180"><tr><td>訓練家招式</td><td>迷你傷藥Ｇ 2/2</td></tr><tr><td>分類</td><td>變化</td></tr><tr><td>對象</td><td>我方全體拍組</td></tr><tr><td></td><td>回復我方全體拍組的ＨＰ，約為最大ＨＰ的２０％。</td></tr></table><table class="move" style="background-color:#ed9bb880"><tr><td>寶可夢招式</td><td>魔法閃耀 ▭▭</td></tr><tr><td>屬性</td><td>妖精</td></tr><tr><td>分類</td><td>特殊</td></tr><tr><td>威力</td><td>50</td></tr><tr><td>命中</td><td>100</td></tr><tr><td>對象</td><td>對手全體拍組</td></tr><tr><td></td><td>沒有追加效果。</td></tr></table><table class="move" style="background-color:#6dbfb180"><tr><td>訓練家招式</td><td>鮮奶油舞步！ 2/2</td></tr><tr><td>分類</td><td>變化</td></tr><tr><td>對象</td><td>我方全體拍組</td></tr><tr><td></td><td>提高我方全體拍組的防禦和特防２階段。</td></tr></table><table class="passive" style="background-color:#4ce1f780"><tr><td>攻擊時能力下降９<br>使出招式攻擊成功時，<br>會降低對手的攻擊、防禦、特攻、特防、速度、<br>命中率、閃避率中的一種能力１階段。</td></tr></table><table class="passive" style="background-color:#4ce1f780"><tr><td>首次上場時場地招式計量槽加速<br>首次上場時，<br>會讓我方場地變成招式計量槽加速狀態。</td></tr></table><table class="passive" style="background-color:#4ce1f780"><tr><td>上場時擊中要害率提升Ｇ１<br>上場時，<br>會提高我方全體拍組的擊中要害率１階段。</td></tr></table><table class="team"><tr><td style="background-color:#ed9bb880">妖精屬性<br>／輔助</td><td style="background-color:#6dbfb180">主角<br>／輔助</td><td style="background-color:#6dbfb180">帕希歐<br>／輔助</td></tr></table></div></div></div>
 	</div>
 
 	<script>
-json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [1014000201, '攻擊+5', '攻擊+5', 0, 5, 1, '568dd1', 1, -1], [1014000202, '防禦+5', '防禦+5', 0, 5, 1, '568dd1', 0, -1], [1014000203, '攻擊+5', '攻擊+5', 0, 5, 1, '568dd1', -1, 0], [1014000204, '特防+5', '特防+5', 0, 5, 1, '568dd1', -1, 1], [1014000205, '速度+5', '速度+5', 0, 5, 1, '568dd1', 0, 1], [1014000206, 'ＨＰ+10', 'ＨＰ+10', 2, 24, 1, '568dd1', 1, 1], [1014000207, '防禦+5', '防禦+5', 2, 24, 1, '568dd1', 2, 1], [1014000208, '特防+5', '特防+5', 2, 24, 1, '568dd1', 1, 2], [1014000209, '速度+5', '速度+5', 2, 24, 1, '568dd1', 3, 1], [1014000210, '毒尾：威力+3', '毒尾：威力+3', 3, 36, 1, '4ab897', 2, 2], [1014000211, '毒尾：威力+3', '毒尾：威力+3', 3, 36, 2, '4ab897', 1, 3], [1014000212, '毒尾：威力+3', '毒尾：威力+3', 3, 36, 1, '4ab897', 3, 2], [1014000213, '毒尾：招式後招式計量槽增加３', '招式成功時，有４０％的機率\n會幫自己增加１條招式計量槽。', 7, 84, 2, 'e1768a', 2, 3], [1014000214, '毒尾：異常機率提升４', '當招式的追加效果可使對手陷入異常狀態時，會提高該追加效果的成功率。', 10, 120, 3, 'e1768a', 1, 4], [1014000215, '中毒無效', '不會陷入中毒狀態和劇毒狀態。', 5, 60, 2, 'e6ce5e', 3, 3], [1014000216, '上場時擊中要害率提升Ｇ１', '上場時，\n會提高我方全體拍組的擊中要害率１階段。', 10, 120, 3, 'e6ce5e', 2, 4], [1014000217, '防禦+5', '防禦+5', 2, 24, 1, '568dd1', -2, 0], [1014000218, '特防+5', '特防+5', 2, 24, 1, '568dd1', -3, 0], [1014000219, '毒尾：威力+3', '毒尾：威力+3', 3, 36, 1, '4ab897', -1, -1], [1014000220, '毒尾：威力+3', '毒尾：威力+3', 3, 36, 1, '4ab897', -2, -1], [1014000221, 'ＨＰ+20', 'ＨＰ+20', 4, 48, 2, '568dd1', -3, -1], [1014000222, '被攻擊時特防提升４', '受到招式攻擊時，有５０％的機率\n會提高自己的特防１階段。', 7, 84, 2, 'e6ce5e', -1, -2], [1014000223, '很行嘛！：招式後招式次數回復２', '招式成功時，有３０％的機率\n會幫該招式的使用次數回復１次。', 7, 84, 2, 'e1768a', -2, -2], [1014000224, '很行嘛！：招式後攻擊提升Ｇ１', '招式成功時，\n會提高我方全體拍組的攻擊１階段。', 10, 120, 3, 'e1768a', -3, -2], [1014000225, '攻擊中毒中的對手時速度提升９', '當對手陷入中毒或劇毒狀態\n且使出招式攻擊成功時，\n會提高自己的速度１階段。', 10, 120, 3, 'e6ce5e', -1, -3], [1014000226, '速度+5', '速度+5', 2, 24, 1, '568dd1', 1, -2], [1014000227, '防禦下降無效', '防禦不會降低。', 5, 60, 1, 'e6ce5e', 2, -3], [1014000228, '防禦+5', '防禦+5', 2, 24, 1, '568dd1', 1, -3], [1014000229, '特防+5', '特防+5', 2, 24, 1, '568dd1', 3, -4], [1014000230, '跺腳：威力+3', '跺腳：威力+3', 3, 36, 1, '4ab897', 2, -4], [1014000231, '跺腳：威力+3', '跺腳：威力+3', 3, 36, 2, '4ab897', 1, -4], [1014000232, '跺腳：威力+3', '跺腳：威力+3', 3, 36, 1, '4ab897', 3, -5], [1014000233, '跺腳：招式後招式計量槽增加３', '招式成功時，有４０％的機率\n會幫自己增加１條招式計量槽。', 7, 84, 2, 'e1768a', 2, -5], [1014000234, '傷藥：ＨＰ回復招式回復量增加１', '當自己使出會回復ＨＰ的招式時，會提高ＨＰ回復量。', 10, 120, 3, 'e1768a', 1, -5], [1014000235, '無傷上場時附帶回復', '在ＨＰ全滿的狀態上場時，\n會讓自己變成附帶回復狀態。', 8, 96, 2, 'e6ce5e', 3, -6], [1014000236, '傷藥：招式後招式次數回復２', '招式成功時，有３０％的機率\n會幫該招式的使用次數回復１次。', 7, 84, 3, 'e1768a', 2, -6], [1014000237, 'ＨＰ+10', 'ＨＰ+10', 2, 24, 1, '568dd1', -2, 2], [1014000238, '防禦+5', '防禦+5', 2, 24, 1, '568dd1', -1, 2], [1014000239, '跺腳：威力+3', '跺腳：威力+3', 3, 36, 1, '4ab897', -3, 3], [1014000240, '跺腳：威力+3', '跺腳：威力+3', 3, 36, 1, '4ab897', -2, 3], [1014000241, '防禦+10', '防禦+10', 4, 48, 2, '568dd1', -1, 3], [1014000242, '拍組招式後解除異常狀態Ｇ９', '使出拍組招式後，\n會解除我方全體拍組的異常狀態。', 7, 84, 2, 'e6ce5e', -3, 4], [1014000243, '畏縮無效', '不會陷入畏縮狀態。', 5, 60, 2, 'e6ce5e', -2, 4], [1014000244, '首次拍組招式後場地招式計量槽加速', '首次使出拍組招式時，\n會讓我方場地變成招式計量槽加速狀態。', 10, 120, 3, 'e6ce5e', -1, 4], [1014000245, '首次危機時ＨＰ回復４', '首次陷入危機時，\n會回復自己的ＨＰ，約為自己最大ＨＰ的４０％。', 10, 120, 3, 'e6ce5e', -3, 5], [1014000246, '侵蝕世界之毒之衝擊：威力+25', '侵蝕世界之毒之衝擊：威力+25', 5, 60, 3, '8974c3', 0, 3], [1014000247, '侵蝕世界之毒之衝擊：威力+25', '侵蝕世界之毒之衝擊：威力+25', 5, 60, 3, '8974c3', 0, -3]]
+json = [[1800095000, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0, []], [1800095001, '攻擊+5', '攻擊+5', 0, 5, 1, '568dd1', 1, -1, []], [1800095002, '防禦+5', '防禦+5', 0, 5, 1, '568dd1', 0, -1, []], [1800095003, '特攻+5', '特攻+5', 0, 5, 1, '568dd1', -1, 0, []], [1800095004, '特防+5', '特防+5', 0, 5, 1, '568dd1', -1, 1, []], [1800095005, '速度+5', '速度+5', 0, 5, 1, '568dd1', 0, 1, []], [1800095006, 'ＨＰ+10', 'ＨＰ+10', 2, 24, 1, '568dd1', 1, 1, []], [1800095007, '防禦+5', '防禦+5', 2, 24, 1, '568dd1', 2, 1, []], [1800095008, '特防+5', '特防+5', 2, 24, 1, '568dd1', 1, 2, []], [1800095009, '攻擊+5', '攻擊+5', 2, 24, 1, '568dd1', 3, 1, []], [1800095010, '撞擊：威力+3', '撞擊：威力+3', 3, 36, 1, '4ab897', 2, 2, []], [1800095011, '撞擊：威力+3', '撞擊：威力+3', 3, 36, 2, '4ab897', 1, 3, []], [1800095012, '撞擊：威力+3', '撞擊：威力+3', 3, 36, 1, '4ab897', 3, 2, []], [1800095013, '撞擊：招式後招式計量槽增加２', '招式成功時，有３０％的機率\n會幫自己增加１條招式計量槽。', 7, 84, 2, 'e1768a', 2, 3, []], [1800095014, '魔法閃耀：招式後招式計量槽增加９', '招式成功時，\n會幫自己增加１條招式計量槽。', 10, 120, 3, 'e1768a', 1, 4, []], [1800095015, '撞擊：攻擊時速度下降４', '使出招式攻擊成功時，有５０％的機率\n會降低對手的速度１階段。', 7, 84, 2, 'e1768a', 3, 3, []], [1800095016, '鮮奶油舞步！：招式後攻擊提升Ｇ１', '招式成功時，\n會提高我方全體拍組的攻擊１階段。', 10, 120, 3, 'e1768a', 2, 4, []], [1800095017, '速度+5', '速度+5', 2, 24, 1, '568dd1', -2, 0, []], [1800095018, '特攻+5', '特攻+5', 2, 24, 1, '568dd1', -3, 0, []], [1800095019, '魔法閃耀：威力+4', '魔法閃耀：威力+4', 3, 36, 1, '4ab897', -1, -1, []], [1800095020, '魔法閃耀：威力+4', '魔法閃耀：威力+4', 3, 36, 1, '4ab897', -2, -1, []], [1800095021, '魔法閃耀：威力+4', '魔法閃耀：威力+4', 3, 36, 2, '4ab897', -3, -1, []], [1800095022, '無傷上場時附帶回復', '在ＨＰ全滿的狀態上場時，\n會讓自己變成附帶回復狀態。', 7, 84, 2, 'e6ce5e', -1, -2, []], [1800095023, '鮮奶油舞步！：招式後招式次數回復２', '招式成功時，有３０％的機率\n會幫該招式的使用次數回復１次。', 7, 84, 2, 'e1768a', -2, -2, []], [1800095024, '鮮奶油舞步！：招式後特攻提升Ｇ１', '招式成功時，\n會提高我方全體拍組的特攻１階段。', 10, 120, 3, 'e1768a', -3, -2, []], [1800095025, '魔法閃耀：攻擊時賦予混亂４', '使出招式攻擊成功時，有５０％的機率\n會讓對手陷入混亂狀態。', 10, 120, 3, 'e1768a', -1, -3, []], [1800095026, 'ＨＰ+10', 'ＨＰ+10', 2, 24, 1, '568dd1', 1, -2, []], [1800095027, '特防+5', '特防+5', 2, 24, 1, '568dd1', 2, -3, []], [1800095028, '防禦+5', '防禦+5', 2, 24, 1, '568dd1', 1, -3, []], [1800095029, '魔法閃耀：威力+4', '魔法閃耀：威力+4', 3, 36, 1, '4ab897', 3, -4, []], [1800095030, '魔法閃耀：威力+4', '魔法閃耀：威力+4', 3, 36, 1, '4ab897', 2, -4, []], [1800095031, '防禦+10', '防禦+10', 4, 48, 2, '568dd1', 1, -4, []], [1800095032, '速度+5', '速度+5', 2, 24, 1, '568dd1', 3, -5, []], [1800095033, '龍屬性防守', '可減輕受到龍屬性招式攻擊時的傷害。', 9, 108, 2, 'e6ce5e', 2, -5, []], [1800095034, '迷你傷藥Ｇ：招式後招式次數回復２', '招式成功時，有３０％的機率\n會幫該招式的使用次數回復１次。', 7, 84, 3, 'e1768a', 1, -5, []], [1800095035, 'ＨＰ+20', 'ＨＰ+20', 4, 48, 2, '568dd1', 3, -6, []], [1800095036, '迷你傷藥Ｇ：ＨＰ回復招式回復量增加１', '當自己使出會回復ＨＰ的招式時，會提高ＨＰ回復量。', 10, 120, 3, 'e1768a', 2, -6, []], [1800095037, '防禦+5', '防禦+5', 2, 24, 1, '568dd1', -2, 2, []], [1800095038, '撞擊：威力+3', '撞擊：威力+3', 3, 36, 1, '4ab897', -1, 2, []], [1800095039, '睡眠無效', '不會陷入睡眠狀態。', 5, 60, 1, 'e6ce5e', -3, 3, []], [1800095040, '撞擊：威力+3', '撞擊：威力+3', 3, 36, 1, '4ab897', -2, 3, []], [1800095041, '特防下降無效', '特防不會降低。', 5, 60, 2, 'e6ce5e', -1, 3, []], [1800095042, '特防+10', '特防+10', 4, 48, 2, '568dd1', -3, 4, []], [1800095043, '解除異常狀態', '當自己首次陷入異常狀態時，\n會解除自己的異常狀態。', 7, 84, 2, 'e6ce5e', -2, 4, []], [1800095044, '首次拍組招式後場地招式計量槽加速', '首次使出拍組招式時，\n會讓我方場地變成招式計量槽加速狀態。', 10, 120, 3, 'e6ce5e', -1, 4, []], [1800095045, '首次危機時ＨＰ回復２', '首次陷入危機時，\n會回復自己的ＨＰ，約為自己最大ＨＰ的２０％。', 8, 96, 3, 'e6ce5e', -3, 5, []], [1800095046, '個人喜好風味之妖精光線：威力+25', '個人喜好風味之妖精光線：威力+25', 5, 60, 3, '8974c3', 0, 3, []], [1800095047, '個人喜好風味之妖精光線：威力+25', '個人喜好風味之妖精光線：威力+25', 5, 60, 3, '8974c3', 0, -3, []]]
 
 		function setCookie(cookieName, cookieValue, cookieDates) {
 			var d = new Date();
@@ -167,7 +184,7 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 		}
 
 		class Tile {
-			constructor(id, skill, effect, energy, orb, lv, color, x, y, check) {
+			constructor(id, skill, effect, energy, orb, lv, color, x, y, releaseItemSet, check) {
 				this.id = id;
 				this.skill = skill;
 				this.effect = effect;
@@ -179,6 +196,7 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 				this.y = y;
 				this.xy = xyz2xy(this.x, this.y);
 				this.hexagon = hexagon(this.xy);
+				this.releaseItemSet = releaseItemSet
 				this.check = check;
 			}
 			draw() {
@@ -197,6 +215,13 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 					h.setAttribute("style", `fill:#${this.color};stroke:#929292;stroke-width:4`);
 					energy = energy - this.energy;
 					orb = orb + this.orb;
+
+					if (this.releaseItemSet) {
+						this.releaseItemSet.forEach(i => {
+							if (!releaseItemSetCountDict[i.item]) releaseItemSetCountDict[i.item] = 0
+							releaseItemSetCountDict[i.item] += i.count
+						})
+					}
 				}
 				h.setAttribute("id", this.id);
 				e.appendChild(h);
@@ -226,9 +251,15 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 				if (this.skill.indexOf('：') != -1) nameDiv.innerHTML = this.skill.replace('：', '<br>')
 				else nameDiv.innerHTML = this.skill
 
-				let energyDiv = document.createElement('div')
-				energyDiv.innerHTML = '能量' + this.energy
-				abilityDiv.appendChild(energyDiv)
+				if (this.releaseItemSet?.length) {
+					let energyDiv = document.createElement('div')
+					energyDiv.innerHTML = this.releaseItemSet.map(i => `${i.item.replace('滴晶', '')}${i.count}`).join(' ')
+					abilityDiv.appendChild(energyDiv)
+				} else {
+					let energyDiv = document.createElement('div')
+					energyDiv.innerHTML = '能量' + this.energy
+					abilityDiv.appendChild(energyDiv)
+				}
 
 				fo.appendChild(abilityDiv)
 				e.appendChild(fo)
@@ -285,6 +316,12 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 				target.style.stroke = "#929292";
 				energy = energy - t.energy;
 				orb = orb + t.orb;
+				if (t.releaseItemSet) {
+					t.releaseItemSet.forEach(i => {
+						if (!releaseItemSetCountDict[i.item]) releaseItemSetCountDict[i.item] = 0
+						releaseItemSetCountDict[i.item] += i.count
+					})
+				}
 
 				document.getElementById('skill').innerHTML = '技能名稱：' + t.skill;
 				document.getElementById('effect').innerHTML = '效果：' + t.effect;
@@ -300,6 +337,12 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 				target.style.stroke = "#" + t.color;
 				energy = energy + t.energy;
 				orb = orb - t.orb;
+				if (t.releaseItemSet) {
+					t.releaseItemSet.forEach(i => {
+						if (!releaseItemSetCountDict[i.item]) releaseItemSetCountDict[i.item] = 0
+						releaseItemSetCountDict[i.item] -= i.count
+					})
+				}
 				document.getElementById('skill').innerHTML = '技能名稱：';
 				document.getElementById('effect').innerHTML = '效果：';
 				for (var i = 0; i < json.length; i++) {
@@ -347,6 +390,7 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 
 			energy = 60;
 			orb = 0;
+			releaseItemSetCountDict = {}
 
 			var h = document.createElementNS('http://www.w3.org/2000/svg', 'polygon');
 			var points = "";
@@ -384,7 +428,7 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 			tiles = new Array();
 			for (var i = 0; i < json.length; i++) {
 				var t = json[i];
-				var tile = new Tile(t[0], t[1], t[2], t[3], t[4], t[5], t[6], t[7], t[8], check[i]);
+				var tile = new Tile(t[0], t[1], t[2], t[3], t[4], t[5], t[6], t[7], t[8], t[9], check[i]);
 				tile.draw();
 				tiles.push(tile);
 			}
@@ -392,8 +436,9 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 				var tile = tiles[i];
 				tile.skin();
 			}
-			document.getElementById('energy').innerHTML = '剩餘力量：' + energy;
-			document.getElementById('orb').innerHTML = '拍檔滴晶：' + orb;
+			document.getElementById('energy').innerHTML = '剩餘力量:' + energy;
+			document.getElementById('orb').innerHTML = '拍檔滴晶:' + orb;
+			document.getElementById('releaseItemSet').innerHTML = Object.keys(releaseItemSetCountDict).filter(key => releaseItemSetCountDict[key]).map(key => `${key}:${releaseItemSetCountDict[key]}`).join(' ');
 		}
 
 		function update() {
@@ -407,8 +452,9 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 			else {
 				check = check.split('');
 			}
-			document.getElementById('energy').innerHTML = '剩餘力量：' + energy;
-			document.getElementById('orb').innerHTML = '拍檔滴晶：' + orb;
+			document.getElementById('energy').innerHTML = '剩餘力量:' + energy;
+			document.getElementById('orb').innerHTML = '拍檔滴晶:' + orb;
+			document.getElementById('releaseItemSet').innerHTML = Object.keys(releaseItemSetCountDict).filter(key => releaseItemSetCountDict[key]).map(key => `${key}:${releaseItemSetCountDict[key]}`).join(' ');
 			var re = new Array();
 			for (var i = 0; i < check.length; i++) {
 				if (check[i] == 1) {
@@ -431,9 +477,9 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 			document.getElementById('sg').innerHTML = '石盤技能：<br>' + re.join('<br>');
 		}
 
-		var no = "10140000002";
-		var name = "阪木&尼多力諾";
-		var tcolor = "815499";
+		var no = "18000020891";
+		var name = "主角&霜奶仙";
+		var tcolor = "ed9bb8";
 		var X = 1080;
 		var Y = 1920;
 		var R = 96;
@@ -441,6 +487,7 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 		var f = 16;
 		var energy = 60;
 		var orb = 0;
+		var releaseItemSetCountDict = {}
 		var checks = ["", "", "", ""];
 		var pres = ["No.1", "No.2", "No.3", "No.4"];
 		var set = 0;
@@ -487,13 +534,18 @@ json = [[1014000200, 'ＨＰ+10', 'ＨＰ+10', 0, 5, 1, '568dd1', 1, 0], [101400
 		var svgH = svgbottom - svgtop;
 		// svg.setAttribute('width', Math.ceil(svgright - svgleft));
 		// svg.setAttribute('height', Math.ceil(svgbottom - svgtop));
-		if (document.documentElement.clientWidth / document.documentElement.clientHeight > svgW / svgH) {
-			svg.setAttribute('width', Math.ceil(svgW / svgH * document.documentElement.clientHeight * 0.9));
-			svg.setAttribute('height', Math.ceil(document.documentElement.clientHeight * 0.9));
-		}
-		else {
-			svg.setAttribute('height', Math.ceil(svgH / svgW * document.documentElement.clientWidth * 0.9));
-			svg.setAttribute('width', Math.ceil(document.documentElement.clientWidth * 0.9));
+		if (svgH < 1920) {
+			if (document.documentElement.clientWidth / document.documentElement.clientHeight > svgW / svgH) {
+				svg.setAttribute('width', Math.ceil(svgW / svgH * document.documentElement.clientHeight * 0.9));
+				svg.setAttribute('height', Math.ceil(document.documentElement.clientHeight * 0.9) - 20);
+			}
+			else {
+				svg.setAttribute('height', Math.ceil(svgH / svgW * document.documentElement.clientWidth * 0.9));
+				svg.setAttribute('width', Math.ceil(document.documentElement.clientWidth * 0.9) - 20);
+			}
+		} else {
+			svg.setAttribute('width', Math.ceil(document.documentElement.clientWidth * 0.9) - 20)
+			svg.setAttribute('height', '')
 		}
 
 	</script>
