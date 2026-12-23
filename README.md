@@ -1,36 +1,41 @@
 <p align="center">⚠<b>石盤點法只保存在本地cookie</b>⚠<br><br>BUG反饋請私信bilibili@米米尔HenryStone<br>或發送郵件至MiMirHenryStone@gmail.com</p><br>
 
-## 2.75.0
-<p><a href="./eventlog.html?v=1795678656">活動</a></p>
-### 2026/11/28
-<p align="center"><a href="./grids/10368000000_共熙&炎武王.html"><img width="256" height="256" src="./scouts/event_8110_1W_ExPokeFes_01.00000000000.png"><br>共熙&炎武王</a></p>
+## 2.76.0
+<p><a href="./eventlog.html?v=1798026429">活動</a></p>
+### 2026/12/31
+<p align="center"><a href="./grids/10369000000_烏羽&蜈蚣王.html"><img width="256" height="256" src="./scouts/event_8120_1W_ExPokeFes_04.00000000000.png"><br>烏羽&蜈蚣王</a></p>
+<p align="center"><a href="./grids/10369000001_烏羽&灰塵山.html"><img src="./icons/10369000001_烏羽&灰塵山.png"><br>烏羽&灰塵山</a></p>
 
-### 2026/11/30
-<p align="center"><a href="./grids/10003100000_美極套裝卡魯穆&妖火紅狐.html"><img width="256" height="256" src="./scouts/event_8110_1W_MasterExFes_03.00000000000.png"><br>美極套裝卡魯穆&妖火紅狐</a></p>
+### 2027/01/01
+<p align="center"><a href="./grids/10113000002_阿蜜&咩利羊.html"><img src="./icons/10113000002_阿蜜&咩利羊.png"><br>阿蜜&咩利羊</a></p>
 
-### 2026/12/01
-<p align="center"><a href="./grids/10136000003_布拉塔諾&小火龍.html"><img src="./icons/10136000003_布拉塔諾&小火龍.png"><br>布拉塔諾&小火龍</a></p>
-<p align="center"><a href="./grids/10336000001_米莫莎&啪嚓海膽.html"><img src="./icons/10336000001_米莫莎&啪嚓海膽.png"><br>米莫莎&啪嚓海膽</a></p>
+### 2027/01/08
+<p align="center"><a href="./grids/10244400000_赫普（２０２７新春）&毛毛角羊.html"><img width="256" height="256" src="./scouts/event_8120_2W_MasterTicket_05.event_8120_2W_MasterTicket_05_01.png"><br>赫普（２０２７新春）&毛毛角羊</a></p>
+<p align="center"><a href="./grids/10028400000_小椿（２０２４新春）&老翁龍.html"><img src="./icons/10028400000_小椿（２０２４新春）&老翁龍.png"><br>小椿（２０２４新春）&老翁龍<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10111400000_阿渡（２０２１新春）&暴鯉龍.html"><img src="./icons/10111400000_阿渡（２０２１新春）&暴鯉龍.png"><br>阿渡（２０２１新春）&暴鯉龍<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10114400000_娜姿（２０２２新春）&鈴鐺響.html"><img src="./icons/10114400000_娜姿（２０２２新春）&鈴鐺響.png"><br>娜姿（２０２２新春）&鈴鐺響<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10115400000_電次（２０２２新春）&電擊魔獸.html"><img src="./icons/10115400000_電次（２０２２新春）&電擊魔獸.png"><br>電次（２０２２新春）&電擊魔獸<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10116410000_小光（２０２３新春）&花舞鳥.html"><img src="./icons/10116410000_小光（２０２３新春）&花舞鳥.png"><br>小光（２０２３新春）&花舞鳥<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10118400000_莉莉艾（２０２１新春）&蝶結萌虻.html"><img src="./icons/10118400000_莉莉艾（２０２１新春）&蝶結萌虻.png"><br>莉莉艾（２０２１新春）&蝶結萌虻<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10127400000_米可利（２０２４新春）&砰頭小丑.html"><img src="./icons/10127400000_米可利（２０２４新春）&砰頭小丑.png"><br>米可利（２０２４新春）&砰頭小丑<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10160400000_水蓮（２０２６新春）&吃吼霸.html"><img src="./icons/10160400000_水蓮（２０２６新春）&吃吼霸.png"><br>水蓮（２０２６新春）&吃吼霸<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10215400000_琉琪亞（２０２３新春）&烈焰馬.html"><img src="./icons/10215400000_琉琪亞（２０２３新春）&烈焰馬.png"><br>琉琪亞（２０２３新春）&烈焰馬<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10257410000_奇巴納（２０２５新春）&沙螺蟒.html"><img src="./icons/10257410000_奇巴納（２０２５新春）&沙螺蟒.png"><br>奇巴納（２０２５新春）&沙螺蟒<br>（拍檔石盤）</a></p>
+<p align="center"><a href="./grids/10303400000_波琵（２０２５新春）&大鋼蛇.html"><img src="./icons/10303400000_波琵（２０２５新春）&大鋼蛇.png"><br>波琵（２０２５新春）&大鋼蛇<br>（拍檔石盤）</a></p>
 
-### 2026/12/11
-<p align="center"><a href="./grids/10293400000_牡丹（２０２６冬季）&鐵包袱.html"><img width="256" height="256" src="./scouts/event_8110_2W_MasterTicket_05.event_8110_2W_MasterTicket_05_01.png"><br>牡丹（２０２６冬季）&鐵包袱</a></p>
+### 2027/01/15
+<p align="center"><a href="./grids/10357900000_阿爾套裝烏栗&蜜集大蛇.html"><img width="256" height="256" src="./scouts/event_8120_3W_UltimateFes_01.00000000000.png"><br>阿爾套裝烏栗&蜜集大蛇</a></p>
 
-### 2026/12/18
-<p align="center"><a href="./grids/10120110000_美極套裝露莎米奈（異裝）&虛吾伊德.html"><img width="256" height="256" src="./scouts/event_8110_3W_MasterExFes_01.00000000000.png"><br>美極套裝露莎米奈（異裝）&虛吾伊德</a></p>
+### 2027/01/17
+<p align="center"><a href="./grids/10294900000_阿爾套裝古魯夏&浩大鯨.html"><img width="256" height="256" src="./scouts/event_8120_3W_UltimateFes_03.00000000000.png"><br>阿爾套裝古魯夏&浩大鯨</a></p>
 
-### 2026/12/25
-<p align="center"><a href="./grids/10110100000_美極套裝小霞&水伊布.html"><img src="./icons/10110100000_美極套裝小霞&水伊布.png"><br>美極套裝小霞&水伊布<br>（拍檔石盤）</a></p>
+### 2027/01/25
+<p align="center"><a href="./grids/10149000000_卡奇&嘎啦嘎啦.html"><img src="./icons/10149000000_卡奇&嘎啦嘎啦.png"><br>卡奇&嘎啦嘎啦<br>（拍檔石盤）</a></p>
 
 ### 專用潛能餅乾
-<p align="center"><a href="./grids/10000100000_美極套裝赤紅（異裝）&皮卡丘.html"><img src="./icons/10000100000_美極套裝赤紅（異裝）&皮卡丘.png"><br>美極套裝赤紅（異裝）&皮卡丘<br>（美極套裝赤紅（異裝）專用潛能餅乾１：拍組極巨化招式後物理增強３）</a></p>
-<p align="center"><a href="./grids/10007100000_美極套裝阿塞蘿拉&卡璞・哞哞.html"><img src="./icons/10007100000_美極套裝阿塞蘿拉&卡璞・哞哞.png"><br>美極套裝阿塞蘿拉&卡璞・哞哞<br>（美極套裝阿塞蘿拉專用道館對戰潛能餅乾１：性情懶散的守護神）</a></p>
-<p align="center"><a href="./grids/10051000000_麗姿&鬃岩狼人.html"><img src="./icons/10051000000_麗姿&鬃岩狼人.png"><br>麗姿&鬃岩狼人<br>（麗姿專用道館對戰潛能餅乾１：為強大而沸騰的野性）</a></p>
-<p align="center"><a href="./grids/10101100000_鳴依（２０１９冬季）&信使鳥.html"><img src="./icons/10101100000_鳴依（２０１９冬季）&信使鳥.png"><br>鳴依（２０１９冬季）&信使鳥<br>（鳴依（２０１９冬季）專用潛能餅乾１：拍組招式後ＨＰ中回復Ｇ１）</a></p>
-<p align="center"><a href="./grids/10119100000_美極套裝格拉吉歐&瑪機雅娜.html"><img src="./icons/10119100000_美極套裝格拉吉歐&瑪機雅娜.png"><br>美極套裝格拉吉歐&瑪機雅娜<br>（美極套裝格拉吉歐專用道館對戰潛能餅乾１：鍛鍊不懈的魂心）</a></p>
-<p align="center"><a href="./grids/10125000000_古茲馬&具甲武者.html"><img src="./icons/10125000000_古茲馬&具甲武者.png"><br>古茲馬&具甲武者<br>（古茲馬專用道館對戰潛能餅乾１：破壞之一分為二）</a></p>
-<p align="center"><a href="./grids/10140110000_美極套裝坂木（異裝）&惡食大王.html"><img src="./icons/10140110000_美極套裝坂木（異裝）&惡食大王.png"><br>美極套裝坂木（異裝）&惡食大王<br>（寶可夢３０週年美極套裝坂木（異裝）專用潛能餅乾：首次上場時＆首次拍組招式後計數加速１）</a></p>
-<p align="center"><a href="./grids/10217000000_帥哥&不良蛙.html"><img src="./icons/10217000000_帥哥&不良蛙.png"><br>帥哥&不良蛙<br>（帥哥專用潛能餅乾１：對手中毒時拍組招式↑４）</a></p>
-<p align="center"><a href="./grids/10122900000_小陽（冠軍）&奈克洛茲瑪.html"><img src="./icons/10122900000_小陽（冠軍）&奈克洛茲瑪.png"><br>小陽（冠軍）&奈克洛茲瑪<br>（小陽（冠軍）專用道館對戰潛能餅乾１：尋找光芒的尖牙）</a></p>
+<p align="center"><a href="./grids/10066010000_鎯琊&胡帕.html"><img src="./icons/10066010000_鎯琊&胡帕.png"><br>鎯琊&胡帕<br>（鎯琊專用潛能餅乾１：特攻提升時拍組招式威力提升４）</a></p>
+<p align="center"><a href="./grids/10294000000_古魯夏&浩大鯨.html"><img src="./icons/10294000000_古魯夏&浩大鯨.png"><br>古魯夏&浩大鯨<br>（古魯夏專用潛能餅乾１：首次拍組招式後物理增強Ｇ１）</a></p>
+<p align="center"><a href="./grids/10302000002_辛俐&雄偉牙.html"><img src="./icons/10302000002_辛俐&雄偉牙.png"><br>辛俐&雄偉牙<br>（辛俐（２）專用潛能餅乾１：攻擊提升時拍組招式威力提升４）</a></p>
 
 <br>
 
@@ -309,6 +314,7 @@
 <a href="./grids/10021900001_青綠（冠軍）&閃電鳥.html"><img src="./icons/10021900001_青綠（冠軍）&閃電鳥.png" width="64" height="64">青綠(冠軍)&閃電鳥</a><br>
 <a href="./grids/10106100000_美極套裝小菊兒&洛托姆.html"><img src="./icons/10106100000_美極套裝小菊兒&洛托姆.png" width="64" height="64">美極套裝小菊兒&洛托姆</a><br>
 <a href="./grids/10112910000_阿響（冠軍）&雷公.html"><img src="./icons/10112910000_阿響（冠軍）&雷公.png" width="64" height="64">阿響(冠軍)&雷公</a><br>
+<a href="./grids/10113000002_阿蜜&咩利羊.html"><img src="./icons/10113000002_阿蜜&咩利羊.png" width="64" height="64">阿蜜&咩利羊</a><br>
 <a href="./grids/10113410000_阿蜜（２０２２冬季）&電龍.html"><img src="./icons/10113410000_阿蜜（２０２２冬季）&電龍.png" width="64" height="64">阿蜜(2022冬季)&電龍</a><br>
 <a href="./grids/10259000000_索妮亞&來電汪.html"><img src="./icons/10259000000_索妮亞&來電汪.png" width="64" height="64">索妮亞&來電汪</a><br>
 <a href="./grids/10279000000_小驅&皮卡丘.html"><img src="./icons/10279000000_小驅&皮卡丘.png" width="64" height="64">小驅&皮卡丘</a><br>
@@ -427,6 +433,7 @@
 <a href="./grids/10329000000_奧爾迪加&麻花犬.html"><img src="./icons/10329000000_奧爾迪加&麻花犬.png" width="64" height="64">奧爾迪加&麻花犬</a><br>
 ### 速戰型
 <a href="./grids/10225000000_夥星&東施喵.html"><img src="./icons/10225000000_夥星&東施喵.png" width="64" height="64">夥星&東施喵</a><br>
+<a href="./grids/10244400000_赫普（２０２７新春）&毛毛角羊.html"><img src="./icons/10244400000_赫普（２０２７新春）&毛毛角羊.png" width="64" height="64">赫普(2027新春)&毛毛角羊</a><br>
 <a href="./grids/10304000000_青木&土龍節節.html"><img src="./icons/10304000000_青木&土龍節節.png" width="64" height="64">青木&土龍節節</a><br>
 <a href="./grids/10029400000_亞莎（工作服）&熔岩蝸牛.html"><img src="./icons/10029400000_亞莎（工作服）&熔岩蝸牛.png" width="64" height="64">亞莎(工作服)&熔岩蝸牛</a><br>
 <a href="./grids/10177000000_帕琦拉&烈箭鷹.html"><img src="./icons/10177000000_帕琦拉&烈箭鷹.png" width="64" height="64">帕琦拉&烈箭鷹</a><br>
@@ -504,6 +511,7 @@
 <a href="./grids/10357000000_烏栗&蜜集大蛇.html"><img src="./icons/10357000000_烏栗&蜜集大蛇.png" width="64" height="64">烏栗&蜜集大蛇</a><br>
 <a href="./grids/10285410000_珠貝（2025週年慶）&火爆獸.html"><img src="./icons/10285410000_珠貝（2025週年慶）&火爆獸.png" width="64" height="64">珠貝(2025週年慶)&火爆獸</a><br>
 <a href="./grids/10295000000_也慈&晶光花.html"><img src="./icons/10295000000_也慈&晶光花.png" width="64" height="64">也慈&晶光花</a><br>
+<a href="./grids/10369000000_烏羽&蜈蚣王.html"><img src="./icons/10369000000_烏羽&蜈蚣王.png" width="64" height="64">烏羽&蜈蚣王</a><br>
 <a href="./grids/10089000003_Ｎ&土地雲.html"><img src="./icons/10089000003_Ｎ&土地雲.png" width="64" height="64">N&土地雲</a><br>
 <a href="./grids/10140000001_坂木&鑽角犀獸.html"><img src="./icons/10140000001_坂木&鑽角犀獸.png" width="64" height="64">坂木&鑽角犀獸</a><br>
 <a href="./grids/10162000002_明輝&土台龜.html"><img src="./icons/10162000002_明輝&土台龜.png" width="64" height="64">明輝&土台龜</a><br>
@@ -542,6 +550,8 @@
 <a href="./grids/10133910000_阿爾套裝小銀&鳳王.html"><img src="./icons/10133910000_阿爾套裝小銀&鳳王.png" width="64" height="64">阿爾套裝小銀&鳳王</a><br>
 <a href="./grids/10110900000_阿爾套裝小霞&寶石海星.html"><img src="./icons/10110900000_阿爾套裝小霞&寶石海星.png" width="64" height="64">阿爾套裝小霞&寶石海星</a><br>
 <a href="./grids/10098900000_阿爾套裝哈烏&雷丘.html"><img src="./icons/10098900000_阿爾套裝哈烏&雷丘.png" width="64" height="64">阿爾套裝哈烏&雷丘</a><br>
+<a href="./grids/10357900000_阿爾套裝烏栗&蜜集大蛇.html"><img src="./icons/10357900000_阿爾套裝烏栗&蜜集大蛇.png" width="64" height="64">阿爾套裝烏栗&蜜集大蛇</a><br>
+<a href="./grids/10294900000_阿爾套裝古魯夏&浩大鯨.html"><img src="./icons/10294900000_阿爾套裝古魯夏&浩大鯨.png" width="64" height="64">阿爾套裝古魯夏&浩大鯨</a><br>
 <a href="./grids/10012900000_阿爾套裝可爾妮&路卡利歐.html"><img src="./icons/10012900000_阿爾套裝可爾妮&路卡利歐.png" width="64" height="64">阿爾套裝可爾妮&路卡利歐</a><br>
 <a href="./grids/10295900000_阿爾套裝也慈&晶光花.html"><img src="./icons/10295900000_阿爾套裝也慈&晶光花.png" width="64" height="64">阿爾套裝也慈&晶光花</a><br>
 <a href="./grids/10091900000_阿爾套裝竹蘭&烈咬陸鯊.html"><img src="./icons/10091900000_阿爾套裝竹蘭&烈咬陸鯊.png" width="64" height="64">阿爾套裝竹蘭&烈咬陸鯊</a><br>
@@ -607,6 +617,7 @@
 <a href="./grids/10054000000_阿桔&叉字蝠.html"><img src="./icons/10054000000_阿桔&叉字蝠.png" width="64" height="64">阿桔&叉字蝠</a><br>
 <a href="./grids/10198000000_小薊&飯匙蛇.html"><img src="./icons/10198000000_小薊&飯匙蛇.png" width="64" height="64">小薊&飯匙蛇</a><br>
 <a href="./grids/10245000001_瑪俐&毒骷蛙.html"><img src="./icons/10245000001_瑪俐&毒骷蛙.png" width="64" height="64">瑪俐&毒骷蛙</a><br>
+<a href="./grids/10369000001_烏羽&灰塵山.html"><img src="./icons/10369000001_烏羽&灰塵山.png" width="64" height="64">烏羽&灰塵山</a><br>
 <a href="./grids/10302000001_辛俐&鯰魚王.html"><img src="./icons/10302000001_辛俐&鯰魚王.png" width="64" height="64">辛俐&鯰魚王</a><br>
 <a href="./grids/10058000001_卡希麗&禿鷹娜.html"><img src="./icons/10058000001_卡希麗&禿鷹娜.png" width="64" height="64">卡希麗&禿鷹娜</a><br>
 <a href="./grids/10130000001_莎莉娜&小箭雀.html"><img src="./icons/10130000001_莎莉娜&小箭雀.png" width="64" height="64">莎莉娜&小箭雀</a><br>
